@@ -53,12 +53,7 @@ test-plugin:
 
 .PHONY: it
 it:
-	python samples_public/kyverno/compliance_to_policy.py
-	python samples_public/kyverno/result_to_compliance.py
-	python samples_public/ocm/compliance_to_policy.py
-	python samples_public/ocm/result_to_compliance.py
-	python samples_public/auditree/compliance_to_policy.py
-	python samples_public/auditree/result_to_compliance.py
+	false
 
 .PHONY: clean
 clean:
